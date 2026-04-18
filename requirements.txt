@@ -1,0 +1,10 @@
+jupyter
+notebook
+ipykernel
+nest_asyncio
+dotenv
+pydantic_ai
+langchain_community
+wikipedia
+tavily
+logfire
