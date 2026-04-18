@@ -2,9 +2,9 @@ jupyter
 notebook
 ipykernel
 nest_asyncio
-dotenv
-pydantic_ai
-langchain_community
+python-dotenv
+pydantic-ai
+langchain-community
 wikipedia
-tavily
+tavily-python
 logfire
